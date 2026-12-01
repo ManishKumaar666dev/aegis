@@ -1,0 +1,17 @@
+# Core
+numpy>=1.26
+opencv-python-headless>=4.9
+pydantic>=2.6
+shapely>=2.0
+networkx>=3.2
+# Detection (edge/GPU)
+ultralytics>=8.3
+# Google
+google-genai>=1.0
+python-dotenv>=1.0
+# Optional (install when you need them)
+# rasterio>=1.3         # DEM-based terrain-aware georeferencing (--dem)
+# osmnx>=2.0            # download live OpenStreetMap roads / hospitals
+# earthengine-api>=1.0  # Sentinel-1 SAR / Sentinel-2 before-after imagery
+# Dev
+pytest>=8.0

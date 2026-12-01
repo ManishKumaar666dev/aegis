@@ -1,0 +1,32 @@
+[
+    {
+        "resource_id": "BOAT-1",
+        "kind": "rescue_boat",
+        "latitude_deg": 13.078700000000001,
+        "longitude_deg": 80.2707
+    },
+    {
+        "resource_id": "BOAT-2",
+        "kind": "rescue_boat",
+        "latitude_deg": 13.0767,
+        "longitude_deg": 80.2737
+    },
+    {
+        "resource_id": "AMB-1",
+        "kind": "ambulance",
+        "latitude_deg": 13.0907,
+        "longitude_deg": 80.2707
+    },
+    {
+        "resource_id": "AMB-2",
+        "kind": "ambulance",
+        "latitude_deg": 13.091700000000001,
+        "longitude_deg": 80.26870000000001
+    },
+    {
+        "resource_id": "TRUCK-1",
+        "kind": "relief_truck",
+        "latitude_deg": 13.087700000000002,
+        "longitude_deg": 80.2707
+    }
+]

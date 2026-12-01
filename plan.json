@@ -1,0 +1,62 @@
+{
+  "assignments": [
+    {
+      "zone_id": "Z01",
+      "resource_id": "BOAT-1",
+      "resource_kind": "rescue_boat",
+      "distance_m": 447.3,
+      "reason": "12 people detected in flooded area"
+    },
+    {
+      "zone_id": "Z01",
+      "resource_id": "AMB-1",
+      "resource_kind": "ambulance",
+      "distance_m": 887.0,
+      "reason": "people present or heavily damaged buildings"
+    }
+  ],
+  "agent_reports": {
+    "scene": {
+      "headline": "Scene summary (offline)",
+      "findings": [
+        "Detected 12 people, 4 vehicles, 7 buildings across 1 zones."
+      ],
+      "zone_notes": []
+    },
+    "damage": {
+      "headline": "Damage summary (offline)",
+      "findings": [],
+      "zone_notes": [
+        {
+          "zone_id": "Z01",
+          "note": "0 damaged of 7 buildings; 52% flooded."
+        }
+      ]
+    },
+    "spatial": {
+      "headline": "Access summary (offline)",
+      "findings": [
+        "Zones cut off from hospitals by flooding: none."
+      ],
+      "zone_notes": []
+    },
+    "priority": {
+      "headline": "Priority ranking (offline)",
+      "findings": [],
+      "zone_notes": [
+        {
+          "zone_id": "Z01",
+          "note": "Risk 62.1: people=1.0, building_damage=0.3, flooding=0.522, isolation=0.28"
+        }
+      ]
+    },
+    "plan": {
+      "headline": "Deployment plan (offline)",
+      "findings": [
+        "BOAT-1 (rescue_boat) -> Z01: 12 people detected in flooded area",
+        "AMB-1 (ambulance) -> Z01: people present or heavily damaged buildings"
+      ],
+      "zone_notes": []
+    }
+  }
+}

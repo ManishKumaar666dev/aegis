@@ -1,0 +1,580 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27036203242734,
+          13.082175291322418
+        ]
+      },
+      "properties": {
+        "detection_id": "person-1",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          522.0,
+          694.0,
+          528.0,
+          702.0
+        ],
+        "first_seen_s": 0.0,
+        "last_seen_s": 4.5,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27096762425556,
+          13.08210567485266
+        ]
+      },
+      "properties": {
+        "detection_id": "building-2",
+        "class_name": "building",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          986.0,
+          690.0,
+          1080.0,
+          720.0
+        ],
+        "first_seen_s": 0.0,
+        "last_seen_s": 5.7,
+        "damage_level": "unknown",
+        "damage_rationale": "Not assessed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27061471122234,
+          13.082185855265532
+        ]
+      },
+      "properties": {
+        "detection_id": "building-3",
+        "class_name": "building",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          678.0,
+          686.0,
+          772.0,
+          720.0
+        ],
+        "first_seen_s": 0.0,
+        "last_seen_s": 5.4,
+        "damage_level": "unknown",
+        "damage_rationale": "Not assessed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27045988470206,
+          13.082444825284975
+        ]
+      },
+      "properties": {
+        "detection_id": "building-4",
+        "class_name": "building",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          480.0,
+          718.0,
+          566.0,
+          720.0
+        ],
+        "first_seen_s": 0.9,
+        "last_seen_s": 6.9,
+        "damage_level": "unknown",
+        "damage_rationale": "Not assessed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702604898191,
+          13.082672862539308
+        ]
+      },
+      "properties": {
+        "detection_id": "person-6",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          292.0,
+          713.0,
+          298.0,
+          720.0
+        ],
+        "first_seen_s": 1.2,
+        "last_seen_s": 7.5,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708788337467,
+          13.082378526727059
+        ]
+      },
+      "properties": {
+        "detection_id": "building-7",
+        "class_name": "building",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          828.0,
+          687.0,
+          922.0,
+          720.0
+        ],
+        "first_seen_s": 1.2,
+        "last_seen_s": 7.5,
+        "damage_level": "unknown",
+        "damage_rationale": "Not assessed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27072204225095,
+          13.082561931578597
+        ]
+      },
+      "properties": {
+        "detection_id": "building-8",
+        "class_name": "building",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          652.0,
+          706.0,
+          746.0,
+          720.0
+        ],
+        "first_seen_s": 2.1,
+        "last_seen_s": 8.1,
+        "damage_level": "unknown",
+        "damage_rationale": "Not assessed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27101399518416,
+          13.082444729809506
+        ]
+      },
+      "properties": {
+        "detection_id": "person-9",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          967.0,
+          242.0,
+          971.0,
+          246.0
+        ],
+        "first_seen_s": 2.4,
+        "last_seen_s": 4.2,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27081089197007,
+          13.082613030184019
+        ]
+      },
+      "properties": {
+        "detection_id": "person-10",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          752.0,
+          680.0,
+          758.0,
+          688.0
+        ],
+        "first_seen_s": 3.0,
+        "last_seen_s": 8.1,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27104291373858,
+          13.082630867768511
+        ]
+      },
+      "properties": {
+        "detection_id": "vehicle-11",
+        "class_name": "vehicle",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          928.0,
+          714.0,
+          944.0,
+          716.0
+        ],
+        "first_seen_s": 3.3,
+        "last_seen_s": 9.3,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2701727852037,
+          13.082541003726412
+        ]
+      },
+      "properties": {
+        "detection_id": "person-12",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          264.0,
+          688.0,
+          266.0,
+          696.0
+        ],
+        "first_seen_s": 3.6,
+        "last_seen_s": 6.3,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27021790887063,
+          13.082990448950351
+        ]
+      },
+      "properties": {
+        "detection_id": "vehicle-14",
+        "class_name": "vehicle",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          246.0,
+          704.0,
+          278.0,
+          720.0
+        ],
+        "first_seen_s": 3.9,
+        "last_seen_s": 9.6,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27101248333486,
+          13.08244431086976
+        ]
+      },
+      "properties": {
+        "detection_id": "person-15",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          966.0,
+          681.0,
+          970.0,
+          688.0
+        ],
+        "first_seen_s": 4.8,
+        "last_seen_s": 7.5,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27043284916394,
+          13.082947582206788
+        ]
+      },
+      "properties": {
+        "detection_id": "person-16",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          350.0,
+          121.0,
+          354.0,
+          124.0
+        ],
+        "first_seen_s": 4.8,
+        "last_seen_s": 5.1,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27018604065991,
+          13.08317967990254
+        ]
+      },
+      "properties": {
+        "detection_id": "building-17",
+        "class_name": "building",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          36.0,
+          714.0,
+          130.0,
+          720.0
+        ],
+        "first_seen_s": 4.8,
+        "last_seen_s": 10.8,
+        "damage_level": "unknown",
+        "damage_rationale": "Not assessed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27043253681225,
+          13.082948531354303
+        ]
+      },
+      "properties": {
+        "detection_id": "person-18",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          346.0,
+          714.0,
+          354.0,
+          720.0
+        ],
+        "first_seen_s": 5.7,
+        "last_seen_s": 9.6,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27111488668075,
+          13.082930978895078
+        ]
+      },
+      "properties": {
+        "detection_id": "person-19",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          903.0,
+          450.0,
+          907.0,
+          454.0
+        ],
+        "first_seen_s": 5.7,
+        "last_seen_s": 9.0,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27125859963735,
+          13.08290942570331
+        ]
+      },
+      "properties": {
+        "detection_id": "vehicle-20",
+        "class_name": "vehicle",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          1008.0,
+          686.0,
+          1042.0,
+          718.0
+        ],
+        "first_seen_s": 5.7,
+        "last_seen_s": 11.7,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27080540595097,
+          13.083080956225787
+        ]
+      },
+      "properties": {
+        "detection_id": "vehicle-21",
+        "class_name": "vehicle",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          594.0,
+          682.0,
+          598.0,
+          716.0
+        ],
+        "first_seen_s": 6.0,
+        "last_seen_s": 11.1,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27090354485057,
+          13.08311769529908
+        ]
+      },
+      "properties": {
+        "detection_id": "building-22",
+        "class_name": "building",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          632.0,
+          674.0,
+          726.0,
+          720.0
+        ],
+        "first_seen_s": 6.0,
+        "last_seen_s": 11.7,
+        "damage_level": "unknown",
+        "damage_rationale": "Not assessed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27080860152546,
+          13.083195842946413
+        ]
+      },
+      "properties": {
+        "detection_id": "person-23",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          576.0,
+          282.0,
+          582.0,
+          290.0
+        ],
+        "first_seen_s": 6.6,
+        "last_seen_s": 8.7,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27080919605896,
+          13.08319625924898
+        ]
+      },
+      "properties": {
+        "detection_id": "person-24",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          576.0,
+          680.0,
+          582.0,
+          688.0
+        ],
+        "first_seen_s": 9.3,
+        "last_seen_s": 11.7,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27111401129599,
+          13.082931068128635
+        ]
+      },
+      "properties": {
+        "detection_id": "person-25",
+        "class_name": "person",
+        "confidence": 0.9,
+        "bounding_box_xyxy_px": [
+          900.0,
+          688.0,
+          908.0,
+          696.0
+        ],
+        "first_seen_s": 9.6,
+        "last_seen_s": 10.8,
+        "damage_level": "unknown",
+        "damage_rationale": ""
+      }
+    }
+  ]
+}

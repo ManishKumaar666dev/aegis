@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27071314214618,
+          13.082722929512611
+        ]
+      },
+      "properties": {
+        "zone_id": "Z01",
+        "person_count": 12,
+        "vehicle_count": 4,
+        "building_count": 7,
+        "damaged_building_count": 0,
+        "mean_damage_severity": 0.3,
+        "flooded_fraction": 0.522,
+        "nearest_hospital_id": "H1",
+        "distance_to_hospital_m": 1400.0,
+        "route_accessible": true,
+        "risk_score": 62.1,
+        "risk_factors": {
+          "people": 1.0,
+          "building_damage": 0.3,
+          "flooding": 0.522,
+          "isolation": 0.28
+        }
+      }
+    }
+  ]
+}

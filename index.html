@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://*.tile.openstreetmap.org https://unpkg.com; connect-src 'self'; media-src 'self'">
+<title>AEGIS — Tamil Nadu Disaster Assessment &amp; Routes</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">AE</div>
+      <div>
+        <h1 class="brand-title">AEGIS Disaster Assessment &amp; Response</h1>
+        <p class="brand-subtitle">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="mission-status">Loading mission telemetry &amp; outputs…</span>
+        </p>
+      </div>
+    </div>
+    <div class="kpi-strip">
+      <div class="kpi-pill">
+        <span class="kpi-label">Objects</span>
+        <span id="kpi-objects" class="kpi-value accent">—</span>
+      </div>
+      <div class="kpi-pill">
+        <span class="kpi-label">People</span>
+        <span id="kpi-people" class="kpi-value">—</span>
+      </div>
+      <div class="kpi-pill">
+        <span class="kpi-label">Vehicles</span>
+        <span id="kpi-vehicles" class="kpi-value">—</span>
+      </div>
+      <div class="kpi-pill">
+        <span class="kpi-label">Buildings</span>
+        <span id="kpi-buildings" class="kpi-value">—</span>
+      </div>
+      <div class="kpi-pill">
+        <span class="kpi-label">Peak Risk</span>
+        <span id="kpi-risk" class="kpi-value danger">—</span>
+      </div>
+      <div class="kpi-pill">
+        <span class="kpi-label">Routes</span>
+        <span id="kpi-routes" class="kpi-value accent">—</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="sidebar">
+      <section class="card">
+        <div class="card-header">
+          <h2 class="card-title">Annotated UAV Feed</h2>
+          <span class="badge info">VP8 WebM</span>
+        </div>
+        <video class="video-frame" controls preload="metadata">
+          <source src="../outputs/annotated.webm" type="video/webm">
+          <source src="../outputs/annotated.mp4" type="video/mp4">
+        </video>
+        <div class="legend-row">
+          <span class="legend-chip"><span class="swatch person"></span>Person</span>
+          <span class="legend-chip"><span class="swatch vehicle"></span>Vehicle</span>
+          <span class="legend-chip"><span class="swatch building"></span>Building</span>
+          <span class="legend-chip"><span class="swatch boat"></span>Boat</span>
+          <span class="legend-chip"><span class="swatch flood"></span>Flood Extent</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2 class="card-title">Response &amp; Evacuation Routes</h2>
+          <span id="routes-count-badge" class="badge info">0 routes</span>
+        </div>
+        <div id="routes-list" class="stack"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2 class="card-title">Priority Zones &amp; Risk Factors</h2>
+          <span id="zone-count-badge" class="badge">0 zones</span>
+        </div>
+        <div id="zones-list" class="stack"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2 class="card-title">Resource Deployment Plan</h2>
+          <span id="assignment-count-badge" class="badge">0 units</span>
+        </div>
+        <div id="assignments-list" class="stack"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2 class="card-title">Agent Briefings</h2>
+          <span class="badge">Auditable</span>
+        </div>
+        <div id="agent-tabs" class="agent-tabs"></div>
+        <h3 id="headline" class="agent-headline"></h3>
+        <ul id="findings" class="clean-list"></ul>
+      </section>
+    </aside>
+
+    <section class="map-stage" id="map-stage">
+      <div class="map-toolbar" id="map-toolbar">
+        <button class="filter-btn active" data-filter="all" type="button">All Objects</button>
+        <button class="filter-btn" data-filter="person" type="button">People</button>
+        <button class="filter-btn" data-filter="vehicle" type="button">Vehicles</button>
+        <button class="filter-btn" data-filter="building" type="button">Buildings</button>
+        <button class="filter-btn active" id="toggle-routes" type="button">Routes On</button>
+        <button class="filter-btn" id="fit-bounds" type="button">Fit Scene</button>
+      </div>
+      <div id="map"></div>
+      <div class="map-footer-pill" id="map-readout">Chennai, Tamil Nadu (WGS-84) · Click any route, marker, or zone</div>
+    </section>
+  </main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
